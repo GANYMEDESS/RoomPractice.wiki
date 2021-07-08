@@ -280,6 +280,3 @@ ViewModelObeserverの()は　→　observer(LifecycleOwner)になります。
 上の説明はSELECTして表示する部分だけですが、コードの中にはINSERTまで作っております。
 INSERTの方はAddUserActivity.ktの方を参考すると理解できると思います。
 見て分からない部分があればいつでも言ってください。
-
-今回の投稿では、RoomDatabaseとは何か、基本的な使い方について作成いたしました。
-次回は現在のプロジェクトにおける適用方法及び改善法について作成する予定です。
